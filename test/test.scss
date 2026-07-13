@@ -1,0 +1,89 @@
+.event-main-container {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition:all 0.3s ease;
+  width: 300px;
+    position: relative;
+}
+.event-main-container:hover {
+  transform: scale(1.08);
+}
+
+img{
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.meta-on-image{
+    position: absolute;
+    width: calc(100% - 20px);
+    padding: 10px;
+
+    .box-icon{
+        height: 30px;
+        width: 30px;
+        border-radius: 5px;
+        background-color: rgba(255, 255, 255, 0.8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #518edc;
+    }
+    .circle-icon{
+        height: 30px;
+        width: 30px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fb1f1f;
+    }
+}
+
+.event-content-container{
+    padding: 10px;
+    .event-tag{
+        display: inline-block;
+        padding: 5px 10px;
+        background-color: #ed4d4d;
+        border-radius: 5px;
+        font-size: 12px;
+        color: #ffffff;
+        margin-bottom: 10px;
+    }
+    .event-title{
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    .event-description{
+        font-size: 14px;
+        color: #555;
+    }  
+    .event-buttons{
+        display: flex;
+        gap: 10px;
+        .more-button{
+            width: 100%;
+            border: none;
+            background-color: #000000;
+            color: #ffffff;
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .buy-button{
+            width: 100%;
+            border: none;
+            background-color: #21bb26;
+            color: #ffffff;
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+    } 
+}
