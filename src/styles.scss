@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+.d-flex{
+    display: flex;
+}
+.jcc{
+    justify-content: center;
+}
+.jcsb{
+    justify-content: space-between;
+}
+.jcsa{
+    justify-content: space-around;
+}
+.jcse{
+    justify-content: space-evenly;
+}
+
+.f-wrap{
+    flex-wrap: wrap;
+}
+.gap-4{
+    gap: 1rem;
+}

@@ -1,0 +1,16 @@
+<div>
+    <h2>Calculator</h2>
+    <p>This is a simple calculator component.</p>
+    <div>
+        <input type="number" [(ngModel)]="num1" placeholder="Enter first number">
+        <select [(ngModel)]="operation">
+            <option value="add">+</option>
+            <option value="subtract">-</option>
+            <option value="multiply">×</option>
+            <option value="divide">÷</option>
+        </select>
+        <input type="number" [(ngModel)]="num2" placeholder="Enter second number">
+        <button (click)="calculate()">=</button>
+        <div class="result">{{result}}</div>
+    </div>
+</div>

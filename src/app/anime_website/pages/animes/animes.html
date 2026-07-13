@@ -1,0 +1,7 @@
+@if(isLoading()) {
+    <p>Loading...</p>
+} @else if(animeList().length > 0) {
+    <p>Anime loaded</p>
+} @else {
+    <p>No anime found.</p>
+}
