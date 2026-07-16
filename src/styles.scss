@@ -1,6 +1,30 @@
 @import 'bootstrap-icons/font/bootstrap-icons.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Italianno&family=Monsieur+La+Doulaise&display=swap');
+
+.courier-prime-bold {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.courier-prime-regular-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.courier-prime-bold-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
 .d-flex{
     display: flex;
+}
+.d-grid{
+    display: grid;
 }
 .jcc{
     justify-content: center;
@@ -20,4 +44,34 @@
 }
 .gap-4{
     gap: 1rem;
+}
+
+body{
+    background-color: #550118;
+      font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: normal;
+      color: #ffa800;
+      padding: 0rem 5rem;
+}
+
+.main-text{
+    color: rgb(214, 157, 13);
+}
+
+.title{
+    font-size: 24px;
+}
+
+.biggest{
+    color: white;
+  font-size: 36px;
+}
+
+.bigger{
+    font-size: 24px;
+}
+
+.big{
+    font-size: 16px;
 }

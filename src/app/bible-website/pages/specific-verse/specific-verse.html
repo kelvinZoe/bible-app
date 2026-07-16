@@ -1,0 +1,9 @@
+<div class=" container">
+    <div class="d-flex jcse">
+        <app-select [label]="'translations'" [disabled]="false" [config]="translations()" (optionSelected)="handleSelectedOption($event)"></app-select>
+        <app-select [label]="'boooks'" [disabled]="translationNotSelected" [config]="books()"></app-select>
+        <app-select [label]="'chapters'" [disabled]="bookNotSelected"></app-select>
+        <app-select [label]="'verses'" [disabled]="chapterNotSected"></app-select>
+    </div>
+
+</div>

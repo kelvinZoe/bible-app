@@ -1,0 +1,51 @@
+
+<!-- <select [(ngModel)]="translationIdentifier" (change)="getChaptersFromTranslation()">
+        <option value="" disabled selected>Select a translation</option>
+  @for(trans of traslationsList(); track trans.identifier){
+    <option [value]="trans.identifier">{{ trans.name }} ({{trans.identifier}})</option>
+  }
+</select> -->
+<div class="header d-flex jcc">
+    <p class="title">Bible Application</p>
+</div>
+<div class="d-grid">
+    <div class="hero-text">
+        <div class="big">
+            - Daily Quotations
+        </div>
+        <div class="biggest">
+
+            <!-- From Uiverse.io by kennyotsu --> 
+
+
+            <i class="bi bi-quote"></i>
+            @if(!verserLoaded()){
+                <div class="card">
+                  <div class="loader">
+                    <p>loading</p>
+                    <div class="words">
+                      <span class="word"> Be Anxious For Nothing</span>
+                      <span class="word">God Loves You</span>
+                      <span class="word">Trust In The Lord</span>
+                      <span class="word">And all things will go your way</span>
+                      <span class="word">For He is Faithfull</span>
+                    </div>
+                  </div>
+                </div>
+            }
+            @else {
+              <div>
+                {{randomVerse().random_verse.text}}
+              </div>
+            }
+       <i class="bi bi-quote rotate"></i>
+        </div>
+        <div class="bigger"></div>
+    </div>
+    <div class="hero-img">
+      <img src="images/openbible.png" alt="open bible image"/>
+    </div>
+</div>
+
+
+  <app-specific-verse></app-specific-verse>

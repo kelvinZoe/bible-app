@@ -1,0 +1,24 @@
+<div class="main-width">
+    <div class="select-container d-flex" [ngClass]="{'disable':disabled}" (click)="toggleDropdown()">
+        <div class="icon" >
+            <i class="{{icon}} display_icon"></i>
+        </div>
+        <div class="label">
+            {{fullLabel}}
+            @if(clicked){
+                <span ><i class="bi bi-chevron-up"></i></span>
+            }
+            @else {
+                <span ><i class="bi bi-chevron-down"></i></span>
+            }
+        </div>    
+    </div>
+
+    @if(clicked){
+        <div class="dropdown-container" >
+            @for(option of options[0]; track option.name){
+                <p (click)="select(option); toggleDropdown()">{{option.name}}</p>
+            }
+        </div>
+    }
+</div>

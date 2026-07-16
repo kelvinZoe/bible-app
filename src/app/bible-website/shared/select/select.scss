@@ -1,0 +1,56 @@
+.main-width{
+    min-width: 300px;
+}
+.select-container{
+    border: 1px solid #ffa800;
+    cursor: pointer;
+    border-radius: 8px;
+    align-items: center;
+    width: 100%;
+}
+.display_icon{
+    position: relative;
+    top: 2px;
+
+}
+
+.icon{
+    padding: 5px;
+    border-right: 1px solid #ffa800;
+}
+
+.label{
+    padding: 5px;
+        white-space: nowrap;      /* Keeps the text on a single line */
+    overflow: hidden;         /* Hides the text that overflows the container */
+    text-overflow: ellipsis;  
+}
+
+.dropdown-container{
+border: 1px solid #ffa800;
+border-radius: 8px;
+margin-top: 5px;
+width: 100%;
+}
+
+p{
+    margin: 5px;
+    padding: 0 10px;
+    border-bottom:1px solid #ffa800 ;
+    white-space: nowrap;      /* Keeps the text on a single line */
+    overflow: hidden;         /* Hides the text that overflows the container */
+    text-overflow: ellipsis;  
+    cursor: pointer;
+}
+
+p:last-child{
+    border-bottom: 0px;
+}
+
+p:hover{
+    background-color: #ffaa0038;
+}
+
+.disable{
+    cursor: not-allowed;
+}
